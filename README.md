@@ -25,7 +25,7 @@ Guide interactif en une page couvrant le parcours complet sur 3 ans de la filiè
 
 ```text
 .
-├── Roadmap IA et Science des Données.html   # Application web autonome (HTML, CSS et JavaScript intégrés)
+├── index.html   # Application web autonome (HTML, CSS et JavaScript intégrés)
 └── README.md
 ```
 
@@ -33,7 +33,7 @@ Guide interactif en une page couvrant le parcours complet sur 3 ans de la filiè
 
 Aucune installation ni étape de compilation n'est requise :
 
-1. Ouvrir [Roadmap IA et Science des Données.html](Roadmap%20IA%20et%20Science%20des%20Donn%C3%A9es.html) directement dans un navigateur web moderne.
+1. Ouvrir [index.html](index.html) directement dans un navigateur web moderne.
 2. *(Optionnel)* Pour l'exécuter via un serveur HTTP local, par exemple avec Python :
 
 ```bash
